@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1560" height="680" viewBox="0 0 1560 680">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#1B1F24" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#1B1F24"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#1B1F24" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#1B1F24"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#1B1F24" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M30,90 L46,74 H406 V294 L390,310" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<path d="M390,90 L406,74" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="30" y="90" width="360" height="220" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<text x="210.0" y="112.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«device»</text>
+<text x="210.0" y="131.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Navegador</text>
+<rect x="60" y="160" width="300" height="100" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="334" y="168" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="330" y="172" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="330" y="180" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="210.0" y="185.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="210.0" y="204.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">GYD STORE (SPA)</text>
+<text x="210.0" y="223.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">frontend/, React 18</text>
+<text x="210.0" y="242.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">token en localStorage</text>
+<path d="M480,40 L496,24 H1546 V604 L1530,620" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<path d="M1530,40 L1546,24" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="480" y="40" width="1050" height="580" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<text x="1005.0" y="62.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«execution environment»</text>
+<text x="1005.0" y="81.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Equipo local (localhost)</text>
+<rect x="540" y="110" width="330" height="90" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<text x="705.0" y="130.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«process»</text>
+<text x="705.0" y="149.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Servidor de desarrollo</text>
+<text x="705.0" y="168.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">react-scripts start</text>
+<text x="705.0" y="187.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">puerto 3000</text>
+<rect x="540" y="320" width="330" height="100" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="844" y="328" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="840" y="332" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="840" y="340" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="705.0" y="345.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="705.0" y="364.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">API REST</text>
+<text x="705.0" y="383.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">backend/, Node + Express</text>
+<text x="705.0" y="402.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">puerto 4000</text>
+<path d="M1100,312 V428 A150.0,12 0 0 0 1400,428 V312" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<ellipse cx="1250.0" cy="312" rx="150.0" ry="12" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<text x="1250.0" y="353.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«database»</text>
+<text x="1250.0" y="372.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">MongoDB</text>
+<text x="1250.0" y="391.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">ecommerceDB</text>
+<text x="1250.0" y="410.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">localhost:27017</text>
+<polyline points="360,180 540,180" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<rect x="400.8" y="160.0" width="68.4" height="16.0" fill="#fff"/>
+<text x="435.0" y="170.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="middle" fill="#1B1F24">HTTP :3000</text>
+<polyline points="360,235 435,235 435,370 540,370" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<rect x="400.8" y="290.0" width="68.4" height="16.0" fill="#fff"/>
+<text x="435.0" y="300.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="middle" fill="#1B1F24">HTTP :4000</text>
+<polyline points="870,370 1100,370" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<rect x="957.0" y="360.0" width="55.9" height="16.0" fill="#fff"/>
+<text x="985.0" y="370.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="middle" fill="#1B1F24">Mongoose</text>
+<path d="M540,470 H1086 L1100,484 V585 H540 Z" fill="#FFFBEA" stroke="#1B1F24" stroke-width="1.2"/>
+<path d="M1086,470 V484 H1100" fill="none" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="550.0" y="492.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">Las llamadas a la API llevan el JWT en x-auth-token.</text>
+<text x="550.0" y="510.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">CORS abierto a cualquier origen: app.use(cors()).</text>
+<text x="550.0" y="528.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">Cada parte trae su Dockerfile (node:16): el</text>
+<text x="550.0" y="546.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">frontend expone 3000 y el backend 4000.</text>
+<text x="780.0" y="666.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="middle" fill="#4A5563">Diagrama de despliegue. El navegador carga la SPA desde el puerto 3000 y la SPA llama a la API en el 4000.</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1500" height="560" viewBox="0 0 1500 560">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#1B1F24" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#1B1F24"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#1B1F24" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#1B1F24"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#1B1F24" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="60" y="80" width="360" height="146" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<text x="240.0" y="97.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«collection» usuarios</text>
+<text x="240.0" y="116.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Usuario</text>
+<polyline points="60,124 420,124" fill="none" stroke="#1B1F24" stroke-width="1.10"/>
+<text x="70.0" y="142.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">_id: ObjectId</text>
+<text x="70.0" y="160.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">nombre: String</text>
+<text x="70.0" y="178.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">email: String (único)</text>
+<text x="70.0" y="196.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">password: String (hash bcrypt)</text>
+<text x="70.0" y="214.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">registro: Date</text>
+<rect x="570" y="80" width="360" height="146" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<text x="750.0" y="97.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«collection» categorias</text>
+<text x="750.0" y="116.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Categoria</text>
+<polyline points="570,124 930,124" fill="none" stroke="#1B1F24" stroke-width="1.10"/>
+<text x="580.0" y="142.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">_id: ObjectId</text>
+<text x="580.0" y="160.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">nombre: String</text>
+<text x="580.0" y="178.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">imagen: String (URL)</text>
+<text x="580.0" y="196.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">creador: ObjectId (Usuario)</text>
+<text x="580.0" y="214.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">creado: Date</text>
+<rect x="1080" y="80" width="380" height="200" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<text x="1270.0" y="97.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«collection» productos</text>
+<text x="1270.0" y="116.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Producto</text>
+<polyline points="1080,124 1460,124" fill="none" stroke="#1B1F24" stroke-width="1.10"/>
+<text x="1090.0" y="142.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">_id: ObjectId</text>
+<text x="1090.0" y="160.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">nombre: String (requerido)</text>
+<text x="1090.0" y="178.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">descripcion: String (requerido)</text>
+<text x="1090.0" y="196.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">stock: Number (requerido)</text>
+<text x="1090.0" y="214.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">precio: Number (requerido)</text>
+<text x="1090.0" y="232.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">imagen: String (requerido)</text>
+<text x="1090.0" y="250.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">categoriaId: ObjectId (Categoria)</text>
+<text x="1090.0" y="268.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">creado: Date</text>
+<polyline points="570,170 420,170" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<rect x="470.2" y="148.0" width="49.7" height="16.0" fill="#fff"/>
+<text x="495.0" y="158.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="middle" fill="#1B1F24">creador</text>
+<text x="555.0" y="192.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="end" fill="#1B1F24">*</text>
+<text x="435.0" y="192.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="start" fill="#1B1F24">1</text>
+<polyline points="1080,170 930,170" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<rect x="967.7" y="148.0" width="74.6" height="16.0" fill="#fff"/>
+<text x="1005.0" y="158.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="middle" fill="#1B1F24">categoriaId</text>
+<text x="1065.0" y="192.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="end" fill="#1B1F24">*</text>
+<text x="945.0" y="192.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="start" fill="#1B1F24">1</text>
+<path d="M60,400 H686 L700,414 V490 H60 Z" fill="#FFFBEA" stroke="#1B1F24" stroke-width="1.2"/>
+<path d="M686,400 V414 H700" fill="none" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="70.0" y="422.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">Las relaciones son referencias ObjectId de Mongoose, sin restricciones</text>
+<text x="70.0" y="440.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">en la base: borrar una categoría no borra ni avisa de sus productos.</text>
+<text x="70.0" y="458.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">Cada categoría guarda quién la creó y solo ese usuario la ve en /admin.</text>
+<text x="750.0" y="546.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="middle" fill="#4A5563">Modelo de datos en MongoDB. Las flechas indican la referencia guardada en cada documento.</text>
+</svg>

@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1620" height="760" viewBox="0 0 1620 760">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#1B1F24" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#1B1F24"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#1B1F24" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#1B1F24"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#1B1F24" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="60" cy="292" r="12" fill="#fff" stroke="#1B1F24" stroke-width="1.5"/>
+<polyline points="60,304 60,338" fill="none" stroke="#1B1F24" stroke-width="1.50"/>
+<polyline points="38,316 82,316" fill="none" stroke="#1B1F24" stroke-width="1.50"/>
+<polyline points="40,366 60,338 80,366" fill="none" stroke="#1B1F24" stroke-width="1.50"/>
+<text x="60.0" y="386.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">Cliente</text>
+<text x="60.0" y="404.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">(frontend)</text>
+<rect x="130" y="90" width="300" height="520" rx="0" fill="none" stroke="#1B1F24" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="142.0" y="112.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1B1F24">1. Rutas (routers/)</text>
+<rect x="150" y="130" width="260" height="70" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="384" y="138" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="380" y="142" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="380" y="150" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="280.0" y="150.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="280.0" y="169.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">usuarioRouters</text>
+<text x="280.0" y="188.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">/api/usuarios</text>
+<rect x="150" y="250" width="260" height="70" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="384" y="258" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="380" y="262" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="380" y="270" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="280.0" y="270.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="280.0" y="289.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">authRouters</text>
+<text x="280.0" y="308.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">/api/auth</text>
+<rect x="150" y="370" width="260" height="70" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="384" y="378" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="380" y="382" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="380" y="390" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="280.0" y="390.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="280.0" y="409.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">categoriaRouters</text>
+<text x="280.0" y="428.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">/api/categoria</text>
+<rect x="150" y="490" width="260" height="70" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="384" y="498" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="380" y="502" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="380" y="510" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="280.0" y="510.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="280.0" y="529.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">productoRouters</text>
+<text x="280.0" y="548.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">/api/producto</text>
+<rect x="470" y="90" width="230" height="520" rx="0" fill="none" stroke="#1B1F24" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="482.0" y="112.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1B1F24">2. Middleware</text>
+<rect x="480" y="300" width="210" height="100" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="664" y="308" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="660" y="312" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="660" y="320" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="585.0" y="316.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="585.0" y="335.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">authMiddleware</text>
+<text x="585.0" y="354.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">lee x-auth-token</text>
+<text x="585.0" y="373.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">jwt.verify(SECRETA)</text>
+<text x="585.0" y="392.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">req.usuario = { id }</text>
+<rect x="740" y="90" width="300" height="520" rx="0" fill="none" stroke="#1B1F24" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="752.0" y="112.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1B1F24">3. Controladores</text>
+<rect x="760" y="130" width="260" height="70" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="994" y="138" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="990" y="142" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="990" y="150" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="890.0" y="159.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="890.0" y="178.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">usuariosControllers</text>
+<rect x="760" y="250" width="260" height="70" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="994" y="258" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="990" y="262" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="990" y="270" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="890.0" y="279.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="890.0" y="298.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">authController</text>
+<rect x="760" y="370" width="260" height="70" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="994" y="378" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="990" y="382" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="990" y="390" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="890.0" y="399.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="890.0" y="418.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">categoriaController</text>
+<rect x="760" y="490" width="260" height="70" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="994" y="498" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="990" y="502" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="990" y="510" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="890.0" y="519.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="890.0" y="538.7" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">productoController</text>
+<rect x="1080" y="90" width="260" height="520" rx="0" fill="none" stroke="#1B1F24" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="1092.0" y="112.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="normal" text-anchor="start" fill="#1B1F24">4. Modelos (Mongoose)</text>
+<rect x="1100" y="190" width="220" height="70" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="1294" y="198" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="1290" y="202" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="1290" y="210" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="1210.0" y="210.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="1210.0" y="229.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Usuario</text>
+<text x="1210.0" y="248.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">models/usuario.js</text>
+<rect x="1100" y="370" width="220" height="70" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="1294" y="378" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="1290" y="382" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="1290" y="390" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="1210.0" y="390.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="1210.0" y="409.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Categoria</text>
+<text x="1210.0" y="428.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">models/categoria.js</text>
+<rect x="1100" y="490" width="220" height="70" rx="0" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<rect x="1294" y="498" width="16" height="20" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="1290" y="502" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<rect x="1290" y="510" width="8" height="4" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="1210.0" y="510.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«component»</text>
+<text x="1210.0" y="529.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">Producto</text>
+<text x="1210.0" y="548.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">models/producto.js</text>
+<path d="M1400,302 V428 A95.0,12 0 0 0 1590,428 V302" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<ellipse cx="1495.0" cy="302" rx="95.0" ry="12" fill="#FFFFFF" stroke="#1B1F24" stroke-width="1.3"/>
+<text x="1495.0" y="358.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">«database»</text>
+<text x="1495.0" y="377.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1B1F24">MongoDB</text>
+<text x="1495.0" y="396.2" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#1B1F24">ecommerceDB</text>
+<polyline points="90,330 130,330" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<rect x="94.5" y="308.0" width="31.0" height="16.0" fill="#fff"/>
+<text x="110.0" y="318.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="middle" fill="#1B1F24">HTTP</text>
+<polyline points="410,165 760,165" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<rect x="560.2" y="145.0" width="49.7" height="16.0" fill="#fff"/>
+<text x="585.0" y="155.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="middle" fill="#1B1F24">pública</text>
+<polyline points="410,285 445,285 445,350 480,350" fill="none" stroke="#1B1F24" stroke-width="1.20"/>
+<polyline points="410,405 445,405 445,350 480,350" fill="none" stroke="#1B1F24" stroke-width="1.20"/>
+<polyline points="410,525 445,525 445,350 480,350" fill="none" stroke="#1B1F24" stroke-width="1.20"/>
+<polyline points="445,350 480,350" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<polyline points="690,350 720,350 720,285 760,285" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<polyline points="690,350 720,350 720,405 760,405" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<polyline points="690,350 720,350 720,525 760,525" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<polyline points="1020,165 1060,165 1060,215 1100,215" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<polyline points="1020,285 1060,285 1060,240 1100,240" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<polyline points="1020,405 1100,405" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<polyline points="1020,525 1100,525" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<polyline points="1320,225 1360,225 1360,365 1400,365" fill="none" stroke="#1B1F24" stroke-width="1.20"/>
+<polyline points="1320,405 1360,405 1360,365 1400,365" fill="none" stroke="#1B1F24" stroke-width="1.20"/>
+<polyline points="1320,525 1360,525 1360,365 1400,365" fill="none" stroke="#1B1F24" stroke-width="1.20"/>
+<polyline points="1360,365 1400,365" fill="none" stroke="#1B1F24" stroke-width="1.20" marker-end="url(#open)"/>
+<path d="M130,640 H876 L890,654 V710 H130 Z" fill="#FFFBEA" stroke="#1B1F24" stroke-width="1.2"/>
+<path d="M876,640 V654 H890" fill="none" stroke="#1B1F24" stroke-width="1.1"/>
+<text x="140.0" y="662.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">Sin token: POST /api/usuarios, POST /api/auth, GET /api/categoria/home y GET /api/producto/home.</text>
+<text x="140.0" y="680.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#1B1F24">El resto de rutas exige el encabezado x-auth-token.</text>
+<text x="810.0" y="746.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.0" font-weight="normal" text-anchor="middle" fill="#4A5563">Diagrama de componentes del backend. Una petición atraviesa las capas 1 a 4.</text>
+</svg>
